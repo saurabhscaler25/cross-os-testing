@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Linux tests
-        run: echo "Running tests on Linux"
+        run: echo "Running tests on Ubuntu Linux"
 
   windows-test:
     runs-on: windows-latest
